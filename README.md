@@ -1,0 +1,37 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Min Khant Maung, Computer Science student at Albukhary International University, Malaysia">
+</picture>
+
+I build web systems in Python and PHP. My recent projects help students find their way around campus and turn paper receipts into checked data.
+
+**I'm looking for a software internship in Malaysia, starting around 22 March 2027.**
+
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/hesb-lens.png" alt="HESB Lens home page">
+      <h3><a href="https://github.com/mink82381-lang/hesb-lens">HESB Lens</a></h3>
+      <p>Reads English and Malay receipts, invoices and utility bills on your own computer. It compares each AI answer with the text printed on the page, and sends the doubtful ones to a person.</p>
+      <p><sub>Python · FastAPI · SQLite · RapidOCR · Qwen on Ollama</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/campus-navigation.png" alt="Illustrated 3D map of the AIU campus">
+      <h3>AIU Campus Navigation</h3>
+      <p>A map of 52 campus places with search, live location and walking directions. Routes are found with Dijkstra's algorithm. The blue line in the banner is one of them.</p>
+      <p><sub>PHP · MySQL · JavaScript · Leaflet · Three.js</sub></p>
+    </td>
+  </tr>
+</table>
+
+**[NaikReady 5G](https://github.com/chitko84/naik_ready)** connects bus passengers who need boarding help with the driver and operator. Built by a team of three for the Cyberjaya 5G Future Talent Innovation Challenge 2026. I worked on the web prototype.
+
+## What I work with
+
+- **Languages:** Python, PHP, JavaScript, SQL
+- **Web and data:** FastAPI, MySQL, SQLite, Leaflet
+- **Also interested in:** Cybersecurity and CTFs, mostly web exploitation and reverse engineering
+
+<sub>Campus paths and map alignment use data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</sub>
