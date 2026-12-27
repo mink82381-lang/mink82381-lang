@@ -32,6 +32,14 @@ I build web systems in Python and PHP. My recent projects help students find the
       <p><sub>Team stack: React · TypeScript · FastAPI · YOLO · Three.js</sub></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <img src="assets/sci-connect.png" alt="SCI Connect home page: Ideas in motion. Impact in the making.">
+      <h3><a href="https://github.com/mink82381-lang/sci-connect-hosting">SCI Connect</a></h3>
+      <p>Takes a school event from proposal to verified report. Students propose, staff approve, participants register and check in with a QR ticket, and approved records export to Excel. Runs locally with demo data.</p>
+      <p><sub>Python · FastAPI · SQLAlchemy · SQLite · JavaScript · WebGL</sub></p>
+    </td>
+  </tr>
 </table>
 
 ## What I work with
