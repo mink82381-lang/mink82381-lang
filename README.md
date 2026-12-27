@@ -11,6 +11,14 @@ I build web systems in Python and PHP. My recent projects help students find the
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <img src="assets/portfolio.png" alt="EzioDeki portfolio home page with a 3D character waving, surrounded by floating 3D objects">
+      <h3>EzioDeki Portfolio</h3>
+      <p>My portfolio website. It has a 3D character that waves and nods to lofi music, a 3D campus map that finds walking routes, and a page for every project.</p>
+      <p><sub>Astro · TypeScript · Three.js · Blender</sub></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="assets/hesb-lens.png" alt="HESB Lens home page">
       <h3><a href="https://github.com/mink82381-lang/hesb-lens">HESB Lens</a></h3>
