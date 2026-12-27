@@ -40,6 +40,20 @@ I build web systems in Python and PHP. My recent projects help students find the
       <p><sub>Python · FastAPI · SQLAlchemy · SQLite · JavaScript · WebGL</sub></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/amsa-election.png" alt="AMSA Election System home page: Your voice shapes what comes next.">
+      <h3>AMSA Election System</h3>
+      <p>Runs a student association election from voter registration to results. Staff issue PINs, each voter gets one ballot per round, ballots are stored without the voter's identity, and ties go to a runoff. Team project.</p>
+      <p><sub>PHP · MySQL · JavaScript · Bootstrap</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/amsa-website.png" alt="AMSA website About Us page">
+      <h3>AMSA Website</h3>
+      <p>The website of the Myanmar student association at AIU, with an admin panel and a points system where members submit activities for approval. I'm part of the team that develops and maintains it.</p>
+      <p><sub>PHP · MySQL · JavaScript · Bootstrap</sub></p>
+    </td>
+  </tr>
 </table>
 
 ## What I work with
