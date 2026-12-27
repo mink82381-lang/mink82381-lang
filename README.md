@@ -24,9 +24,15 @@ I build web systems in Python and PHP. My recent projects help students find the
       <p><sub>PHP · MySQL · JavaScript · Leaflet · Three.js</sub></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <img src="assets/naikready.png" alt="NaikReady 5G home page: Every Arrival. A Chance to Board.">
+      <h3><a href="https://github.com/chitko84/naik_ready">NaikReady 5G</a></h3>
+      <p>Connects bus passengers who need boarding help with the driver and operator. Built by a team of three for the Cyberjaya 5G Future Talent Innovation Challenge 2026. I worked on the web prototype. The repo belongs to our team leader, Chit Ko Ko.</p>
+      <p><sub>Team stack: React · TypeScript · FastAPI · YOLO · Three.js</sub></p>
+    </td>
+  </tr>
 </table>
-
-**[NaikReady 5G](https://github.com/chitko84/naik_ready)** connects bus passengers who need boarding help with the driver and operator. Built by a team of three for the Cyberjaya 5G Future Talent Innovation Challenge 2026. I worked on the web prototype.
 
 ## What I work with
 
