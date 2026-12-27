@@ -26,6 +26,14 @@ I build web systems in Python and PHP. My recent projects help students find the
   </tr>
   <tr>
     <td colspan="2" valign="top">
+      <img src="assets/waferwatch.png" alt="WaferWatch overview: failure rate by batch, top sensors and a map of every unit">
+      <h3><a href="https://github.com/mink82381-lang/waferwatch">WaferWatch</a></h3>
+      <p>Shows when units failed in semiconductor production data and which sensors read differently on them. Tested on SECOM, a public dataset with 1,567 units and 590 sensors. Its failure prediction is checked on later units and compared with simply saying "pass".</p>
+      <p><sub>Python · FastAPI · SQLite · pandas · scikit-learn · JavaScript</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <img src="assets/naikready.png" alt="NaikReady 5G home page: Every Arrival. A Chance to Board.">
       <h3><a href="https://github.com/chitko84/naik_ready">NaikReady 5G</a></h3>
       <p>Connects bus passengers who need boarding help with the driver and operator. Built by a team of three for the Cyberjaya 5G Future Talent Innovation Challenge 2026. I worked on the web prototype. The repo belongs to our team leader, Chit Ko Ko.</p>
